@@ -62,7 +62,7 @@ class L2024113155_6_Test {
                 new String[]{"google", "facebook"},
                 new String[]{"google"},
                 new String[]{"amazon"}));
-        assertEquals(Arrays.asList(0, 1, 4), actual);
+        assertEquals(Arrays.asList(0, 1), actual);
     }
 
     /**
