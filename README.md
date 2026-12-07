@@ -28,3 +28,8 @@ Lab4-2024113155/
 ```bash
 mvn -B test
 ```
+
+## Jenkins CI
+
+本仓库的 `dev` 分支同时接入 Jenkins Freestyle 任务：Poll SCM 每 3 分钟检查一次变更，
+检出后执行 Maven 测试，并由 GitHub CLI 自动创建 `dev → main` 的 Pull Request。
